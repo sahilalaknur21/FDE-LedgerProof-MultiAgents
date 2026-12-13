@@ -1,5 +1,5 @@
 [project]
-name = "crossexam"
+name = "fde-ledgerproof-multiagents"
 version = "0.2.0"
 description = "Multi-agent supply-chain document processing: LangChain v1, Celery, Redis, PostgreSQL, GCP"
 requires-python = ">=3.12"
